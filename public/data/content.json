@@ -1,0 +1,29 @@
+[
+    {
+        "id": 1,
+        "title":"Exemple content",
+        "lead":"Inner content exemple",
+        "date": "2026-11-01",
+        "src": "",
+        "target":"content",
+        "href":"#about"
+    },
+    {
+        "id": 2,
+        "title":"Exemple modal",
+        "lead":"Modal content exemple.",
+        "date": "2026-11-01",
+        "src": "",
+        "target":"modal",
+        "href":"#about"
+    },
+    {
+        "id": 3,
+        "title":"Exemple outer",
+        "lead":"Outer content exemple",
+        "date": "2026-11-01",
+        "src": "",
+        "target":"outer",
+        "href":"https://martchelou.github.io/"
+    }
+]

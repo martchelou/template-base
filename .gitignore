@@ -1,0 +1,9 @@
+# files
+.vscode
+*.map
+*.bkp
+# directories
+tmp
+node_modules
+package-lock.json
+!robots.txt
